@@ -1,0 +1,290 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* HEADER */
+.header {
+  background-color: #1b5e20;
+  color: white;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.nav a:hover {
+  text-decoration: underline;
+}
+
+/* HERO */
+.hero {
+  background-color: #e8f5e9;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 18px;
+  max-width: 700px;
+  margin: 0 auto 25px;
+}
+
+.btn {
+  background-color: #1b5e20;
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+  }
+
+  .nav {
+    margin-top: 10px;
+  }
+
+  .nav a {
+    margin: 0 10px;
+  }
+}
+
+/* PRODUCTS */
+.products {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.products h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #1b5e20;
+}
+
+.products-intro {
+  max-width: 700px;
+  margin: 0 auto 40px;
+}
+
+.product-list {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.product-card {
+  background: #ffffff;
+  padding: 25px;
+  max-width: 300px;
+  border-radius: 6px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.product-card h3 {
+  color: #1b5e20;
+  margin-bottom: 10px;
+}
+
+.product-card ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+/* ABOUT */
+.about {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+
+.about h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #1b5e20;
+}
+
+.about p {
+  margin-bottom: 15px;
+}
+
+.about-values {
+  display: flex;
+  gap: 30px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.value-card {
+  background: #ffffff;
+  padding: 25px;
+  max-width: 260px;
+  border-radius: 6px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.value-card h3 {
+  margin-bottom: 10px;
+  color: #1b5e20;
+}
+
+/* CONTACT */
+.contact {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.contact h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #1b5e20;
+}
+
+.contact-wrapper {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+/* FORM */
+.contact-form {
+  background: #ffffff;
+  padding: 25px;
+  max-width: 350px;
+  width: 100%;
+  border-radius: 6px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+}
+
+.contact-form button {
+  width: 100%;
+  background: #1b5e20;
+  color: white;
+  padding: 12px;
+  border: none;
+  cursor: pointer;
+}
+
+/* INFO */
+.contact-info {
+  max-width: 300px;
+  text-align: left;
+}
+
+.contact-info h3 {
+  margin-top: 15px;
+  color: #1b5e20;
+}
+
+.whatsapp-btn {
+  display: inline-block;
+  margin-top: 10px;
+  background: #25d366;
+  color: white;
+  padding: 10px 15px;
+  text-decoration: none;
+}
+
+/* QUALITY */
+.quality {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.quality h1 {
+  font-size: 32px;
+  margin-bottom: 15px;
+  color: #1b5e20;
+}
+
+.quality-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.quality-card {
+  background: #ffffff;
+  padding: 25px;
+  max-width: 260px;
+  border-radius: 6px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.quality-card h3 {
+  margin-bottom: 10px;
+  color: #1b5e20;
+}
+
+/* NUTRITION TABLE */
+.nutrition-chart {
+  margin-top: 50px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.nutrition-chart h2 {
+  color: #1b5e20;
+  margin-bottom: 15px;
+}
+
+.nutrition-chart table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.nutrition-chart th,
+.nutrition-chart td {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+.nutrition-chart th {
+  background-color: #e8f5e9;
+  text-align: left;
+}
